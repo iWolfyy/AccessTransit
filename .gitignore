@@ -53,3 +53,5 @@ firebase-debug.log
 
 # Local database backups, reset plans and generated account credentials.
 /.private/
+config.bat
+node_modules
